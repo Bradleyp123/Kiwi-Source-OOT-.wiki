@@ -4,3 +4,5 @@ I don't currently understand the inner workings of his shader, for information o
 https://developer.valvesoftware.com/wiki/Adding_PBR_to_Your_Mod
 And 
 https://github.com/thexa4/source-pbr
+
+(Not currently working, Shaders are WIP)
