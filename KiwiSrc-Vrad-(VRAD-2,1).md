@@ -6,7 +6,7 @@ The name follows this format: VRAD version, Engine Version aka 2,1
 ### Updated subdivision code
 ### Updated Raytrace code
 ### Lightmapped AO (Maybe)
-### Higher Res Lightmapes
+### Higher Resolution Lightmaps
 ----------------------------------------------------------------
 
 ----------------------------------------------------------------
