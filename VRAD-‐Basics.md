@@ -26,4 +26,7 @@ Pases,
 in VRAD Passes are how many times vrad dose the Ray Tracing, 
 Higher number = Better Lightmap but Higher number = Longer compile time
 
+
+Resources:
+https://graphics.stanford.edu/courses/cs348b-00/lectures/
 https://en.wikipedia.org/wiki/Radiosity_(computer_graphics)
