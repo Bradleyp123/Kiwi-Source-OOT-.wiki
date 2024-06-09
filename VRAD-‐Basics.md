@@ -5,3 +5,19 @@ VRAD subdivided the map into patches, in Vrad these are "Pixels", on the lightma
 
 For more information visit:
 https://github.com/noodlecollie/gpurad/blob/master/How%20VRAD%20works.md
+
+KiwiSrc Discoverys:
+Another of the subdivision code (and probably radiosity algorithm) is in "Vrad.cpp" in the main vrad project. 
+This appears to dictate some of the subdivision and a single value related to radiosity "
+unsigned	numbounce = 256; // 25; /* Originally this was 8 */
+
+float		maxchop = 2; // coarsest allowed number of luxel widths for a patch
+float		minchop = 2; // "-chop" tightest number of luxel widths for a patch, used on edges
+float		dispchop = 8.0f;	// number of luxel widths for a patch
+float		g_MaxDispPatchRadius = 1500.0f;			// Maximum radius allowed for displacement patches
+qboolean	g_bDumpPatches;"
+The changes from stock:
+Numbounce 100 > 256
+Minchop 4 > 2
+Maxchop 4 > 2
+This should give up slightly better lightmaps for now, but changes will probably need to be made to get smaller patches (higher res lightmap)
