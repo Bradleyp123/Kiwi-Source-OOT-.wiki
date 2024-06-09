@@ -13,5 +13,7 @@ The name follows this format: VRAD version, Engine Version aka 2,1
 Possible VRAD 3,1:
 
 CUDA Accelerated Radiosity
+
 Improved Ray trace calculations
+
 Improved Lightmap's   
