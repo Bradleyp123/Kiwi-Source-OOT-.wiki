@@ -10,9 +10,6 @@ Current implementation
 		/game (acts as hl2)
 "
 
-Ideas:
-Storing .BSP files in their own .VPK, when you compile the map it will be included in the Gameinfo.txt,
-This means smaller maps (aka bigger lightmaps).
 
 
 
