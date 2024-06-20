@@ -1,5 +1,5 @@
 First off... the name,
-The name follows this format: VRAD version, Engine Version aka 2,1.21
+The name follows this format: VRAD version, Engine Version aka 2,1.24
 ----------------------------------------------------------------
 ### this is a modded version of vrad, It has smaller subdivision, smaller luxels and more passes.
 ### Planned updates to VRAD 2,1:
